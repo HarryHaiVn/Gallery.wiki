@@ -18,3 +18,5 @@ Ex:
 ***Baseline alignment**: If you have two TextView and you want to align in a line. ConstraintLayout alows you can align them with _Edit Baseline_ ![](https://developer.android.com/studio/images/buttons/layout-editor-action-baseline.png). And click the text baseline and drag the line to another baseline.
 XMl:`` app:layout_constraintBaseline_toBaselineOf="@+id/message"``
 
+***Guideline**: You can add a vertical or horizontal guideline in [ConstraintLayout ](https://developer.android.com/training/constraint-layout/) with some dp.The childs view can base margin in it. You can use   ``app:layout_constraintStart_toStartOf="@+id/guideline" app:layout_constraintGuide_percent="0.1"...``
+
