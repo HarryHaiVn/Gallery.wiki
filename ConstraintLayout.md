@@ -1,14 +1,20 @@
-This document will guide you.How to build layout with constraint layout.
+This document will show you some thing different of [ConstraintLayout ](https://developer.android.com/training/constraint-layout/) with other layout (RelativeLayout, LinearLayout...).
 
 **Getting Started**
-ConstraitLayout is allow you to build large and complex layouts with a flat view hierarchy(no nested view groups).It's more flexible than RelaytiveLayout and easier to use with Android Studio's Layout Editor.
+
+[ConstraintLayout ](https://developer.android.com/training/constraint-layout/) is allow you to build large and complex layouts with a flat view hierarchy(no nested view groups).It's more flexible than RelaytiveLayout and easier to use with Android Studio's Layout Editor.
 
 *To define a view's position in ConstraintLayout, you need to add at least one horizontal and one vertical for the view.
 Ex:
- <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Hello World"
-        app:layout_constraintLeft_toLeftOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+ ``app:layout_constraintLeft_toLeftOf="parent"
+  app:layout_constraintTop_toTopOf="parent"``
+
+***Alignment**: With [ConstraintLayout ](https://developer.android.com/training/constraint-layout/).You can align the edge of a view to the same of another view.But One point.
+It's different.If you want to align a view in the middle of another view.You can create a constraint on both sides.
+Ex:
+        ``app:layout_constraintStart_toStartOf="@+id/content"
+          app:layout_constraintEnd_toEndOf="@+id/content"``
+
+***Baseline alignment**: If you have two TextView and you want to align in a line. ConstraintLayout alows you can align them with _Edit Baseline_ ![](https://developer.android.com/studio/images/buttons/layout-editor-action-baseline.png). And click the text baseline and drag the line to another baseline.
+XMl:`` app:layout_constraintBaseline_toBaselineOf="@+id/message"``
 
