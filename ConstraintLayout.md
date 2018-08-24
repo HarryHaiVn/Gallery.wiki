@@ -20,3 +20,6 @@ XMl:`` app:layout_constraintBaseline_toBaselineOf="@+id/message"``
 
 ***Guideline**: You can add a vertical or horizontal guideline in [ConstraintLayout ](https://developer.android.com/training/constraint-layout/) with some dp.The childs view can base margin in it. You can use   ``app:layout_constraintStart_toStartOf="@+id/guideline" app:layout_constraintGuide_percent="0.1"...``
 
+***`Chains`**: Chains provide group-like behavior in a single axis (horizontally or vertically). The other axis can be constrained independently
+Chains has four modes: spread inside, package, spread and weighted. Here is an example image:
+![](https://viblo.asia/uploads/2d0c6894-15a8-403b-82e7-503808a130a9.png)
